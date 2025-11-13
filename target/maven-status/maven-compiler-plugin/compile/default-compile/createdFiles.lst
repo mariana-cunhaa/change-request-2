@@ -1,0 +1,16 @@
+com/mycompany/mavenproject1/model/Pedido.class
+com/mycompany/mavenproject1/service/CalculadoraDescontoPedidoService.class
+com/mycompany/mavenproject1/service/FormaDescontoTaxaPorBairro.class
+com/mycompany/mavenproject1/model/DescontoPorEvento.class
+Main.class
+com/mycompany/mavenproject1/service/EventoDescontoService.class
+com/mycompany/mavenproject1/service/CupomDescontoService.class
+com/mycompany/mavenproject1/model/CupomDescontoTaxaEntrega.class
+com/mycompany/mavenproject1/service/FormaDescontoValorPedido.class
+com/mycompany/mavenproject1/model/Item.class
+com/mycompany/mavenproject1/service/FormaDescontoPorTipoItem.class
+com/mycompany/mavenproject1/service/FormaDescontoTaxaPorTipoCliente.class
+com/mycompany/mavenproject1/service/IFormaDescontoTaxaEntrega.class
+com/mycompany/mavenproject1/model/Cupom.class
+com/mycompany/mavenproject1/service/ValidadorCupomService.class
+com/mycompany/mavenproject1/model/Cliente.class
